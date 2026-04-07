@@ -2,14 +2,21 @@
 
     <item
         android:id="@+id/nav_home"
-        android:title="Home"/>
+        android:title="Home"
+        android:icon="@android:drawable/ic_menu_view"/>
 
     <item
         android:id="@+id/nav_perfil"
-        android:title="Perfil"/>
+        android:title="Perfil"
+        android:icon="@android:drawable/ic_menu_myplaces"/>
 
     <item
         android:id="@+id/nav_config"
-        android:title="Config"/>
+        android:title="Config"
+        android:icon="@android:drawable/ic_menu_manage"/>
 
+    <item
+        android:id="@+id/nav_sobre"
+        android:title="Sobre"
+        android:icon="@android:drawable/ic_menu_info_details"/>
 </menu>

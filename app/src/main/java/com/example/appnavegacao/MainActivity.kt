@@ -18,6 +18,7 @@ class MainActivity : AppCompatActivity() {
                 R.id.nav_home -> HomeFragment()
                 R.id.nav_perfil -> PerfilFragment()
                 R.id.nav_config -> ConfigFragment()
+                R.id.nav_sobre -> SobreFragment()
                 else -> null
             }
 
